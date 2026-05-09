@@ -1,0 +1,11 @@
+.env
+
+backend/.env
+
+__pycache__/
+
+*.pyc
+
+voice-tutor/voices/
+
+node_modules/
